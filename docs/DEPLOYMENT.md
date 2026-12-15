@@ -3,9 +3,9 @@
 ## Where it runs
 
 - Server: `kcalb-platform-1`.
-- Folder: `/srv/kcalb/applications/xitchain-evm-explorer` (mirrored in [`server/`](../server/)).
-- Docker Compose project: `xitchain-evm-explorer`; volumes `xitchain-evm-explorer_backend_db`, `xitchain-evm-explorer_stats_db`, `xitchain-evm-explorer_redis_data`; networks `xitchain-evm-explorer_internal` (no internet) and `xitchain-evm-explorer_egress`.
-- Ports, all on `127.0.0.1`: backend API `15100`, frontend `15101`, stats `15002`. Nginx on the host publishes `https://evm-explorer-testnet.xitchain.com` (stats under `/stats-service`); it serves `/assets/envs.js` with `Cache-Control: no-cache` so a configuration change shows at once.
+- Folder: `/srv/kcalb/applications/xitchain-pq-evm-explorer` (mirrored in [`server/`](../server/)).
+- Docker Compose project: `xitchain-pq-evm-explorer`; volumes `xitchain-pq-evm-explorer_backend_db`, `xitchain-pq-evm-explorer_stats_db`, `xitchain-pq-evm-explorer_redis_data`; networks `xitchain-pq-evm-explorer_internal` (no internet) and `xitchain-pq-evm-explorer_egress`.
+- Ports, all on `127.0.0.1`: backend API `15110`, frontend `15111`, stats `15012`. Nginx on the host publishes `https://evm-explorer-testnet.xitchain.com` (stats under `/stats-service`); it serves `/assets/envs.js` with `Cache-Control: no-cache` so a configuration change shows at once.
 - The backend indexes the chain from the testnet sentry node's EVM JSON-RPC.
 
 ## Services
@@ -28,9 +28,9 @@ The images are built locally (see [`build/`](../build/) and [`BLOCKSCOUT_IMAGE_P
 ## Update a service
 
 ```bash
-cd /srv/kcalb/applications/xitchain-evm-explorer
+cd /srv/kcalb/applications/xitchain-pq-evm-explorer
 docker compose -f compose.json config --quiet          # check first
-docker compose -p xitchain-evm-explorer -f compose.json up -d <service>
+docker compose -p xitchain-pq-evm-explorer -f compose.json up -d <service>
 ```
 
 Then check `https://evm-explorer-testnet.xitchain.com/`, `/address/<any address>`, `/tx/<hash>`, `/block/1` and `/api/v2/stats`.

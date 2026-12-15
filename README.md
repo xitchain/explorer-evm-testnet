@@ -7,7 +7,7 @@ Configuration and build recipes of the public EVM explorer of the Xitcoin testne
 | Property | Value |
 |---|---|
 | Network | Xitcoin Testnet |
-| EVM chain ID | `101089` |
+| EVM chain ID | `101090` |
 | Native currency | XTC |
 | Decimals | 18 |
 | Explorer | https://evm-explorer-testnet.xitchain.com/ |
@@ -23,7 +23,7 @@ Public network configuration: [`xitcoin-xtc/testnets`](https://github.com/xitcoi
 
 | Folder | Content |
 |---|---|
-| [`server/`](server/) | The explorer's deployment folder, file for file as on the server (`/srv/kcalb/applications/xitchain-evm-explorer`), except that passwords live in `.env` (template: [`server/.env.example`](server/.env.example)). |
+| [`server/`](server/) | The explorer's deployment folder, file for file as on the server (`/srv/kcalb/applications/xitchain-pq-evm-explorer`), except that passwords live in `.env` (template: [`server/.env.example`](server/.env.example)). |
 | [`build/`](build/) | How the backend and frontend images were built (13/09/2026), and the frontend fix of 21/11/2026 is in `server/frontend-fix.Dockerfile`. |
 | [`docs/`](docs/) | Deployment notes, image provenance, frontend configuration, API reference. |
 
