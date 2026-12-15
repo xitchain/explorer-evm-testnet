@@ -3,7 +3,7 @@
   "info": {
     "title": "Xitcoin Testnet Explorer API",
     "version": "2.0",
-    "description": "Public REST API for the Xitcoin EVM testnet explorer. EVM chain ID: 101089."
+    "description": "Public REST API for the Xitcoin EVM testnet explorer. EVM chain ID: 101090."
   },
   "servers": [
     {
