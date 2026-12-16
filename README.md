@@ -6,7 +6,7 @@ Configuration and build recipes of the public EVM explorer of the Xitcoin testne
 
 | Property | Value |
 |---|---|
-| Network | Xitcoin Testnet |
+| Network | Xitchain Testnet |
 | EVM chain ID | `101090` |
 | Native currency | XTC |
 | Decimals | 18 |
@@ -15,7 +15,7 @@ Configuration and build recipes of the public EVM explorer of the Xitcoin testne
 | Faucet | https://faucet-testnet.xitchain.com/ |
 | Project | https://xitcoin.com/chain/ |
 
-Cosmos-style and EVM-style addresses coexist on Xitcoin Testnet. This does not imply a bridge or a second token: XTC is the native asset exposed through both interfaces.
+Cosmos-style and EVM-style addresses coexist on Xitchain Testnet. This does not imply a bridge or a second token: XTC is the native asset exposed through both interfaces.
 
 Public network configuration: [`xitcoin-xtc/testnets`](https://github.com/xitcoin-xtc/testnets). Node software: [`xitcoin-xtc/pos-chain`](https://github.com/xitcoin-xtc/pos-chain).
 
