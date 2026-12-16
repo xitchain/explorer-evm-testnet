@@ -264,9 +264,10 @@
         "./frontend-public.json:/app/frontend-public.json:ro",
         "./envs.js:/app/public/assets/envs.js:ro",
         "./network_logo.svg:/app/public/assets/configs/network_logo.svg:ro",
-        "./network_logo.svg:/app/public/assets/configs/network_icon.svg:ro",
-        "./network_logo.svg:/app/public/assets/configs/network_logo_dark.svg:ro",
-        "./network_logo.svg:/app/public/assets/configs/network_icon_dark.svg:ro"
+        "./network_icon.svg:/app/public/assets/configs/network_icon.svg:ro",
+        "./network_logo_dark.svg:/app/public/assets/configs/network_logo_dark.svg:ro",
+        "./network_icon.svg:/app/public/assets/configs/network_icon_dark.svg:ro",
+        "./favicon:/app/public/assets/favicon:ro"
       ],
       "entrypoint": [
         "node",
