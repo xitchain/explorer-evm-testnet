@@ -5,7 +5,7 @@
 - Server: `kcalb-platform-1`.
 - Folder: `/srv/kcalb/applications/xitchain-pq-evm-explorer` (mirrored in [`server/`](../server/)).
 - Docker Compose project: `xitchain-pq-evm-explorer`; volumes `xitchain-pq-evm-explorer_backend_db`, `xitchain-pq-evm-explorer_stats_db`, `xitchain-pq-evm-explorer_redis_data`; networks `xitchain-pq-evm-explorer_internal` (no internet) and `xitchain-pq-evm-explorer_egress`.
-- Ports, all on `127.0.0.1`: backend API `15110`, frontend `15111`, stats `15012`. Nginx on the host publishes `https://evm-explorer-testnet.xitchain.com` (stats under `/stats-service`); it serves `/assets/envs.js` with `Cache-Control: no-cache` so a configuration change shows at once.
+- Ports, all on `127.0.0.1`: backend API `15110`, frontend `15111`, stats `15012`. Nginx on the host publishes `https://evm-explorer-testnet.xitchain.com` (stats under `/stats-service`); it serves `/assets/envs.js` with `Cache-Control: private, no-store` so a configuration change shows at once.
 - The backend indexes the chain from the testnet sentry node's EVM JSON-RPC.
 
 ## Services
