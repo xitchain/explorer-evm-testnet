@@ -7,7 +7,7 @@ The frontend reads its public settings from two files in [`server/`](../server/)
 
 They must contain exactly the same keys and values: `launch-frontend.cjs` refuses to start if they differ. Change both together, then recreate the `frontend` service.
 
-Main settings: network name `Xitcoin Testnet`, chain ID `101090`, currency XTC (18 decimals), testnet flag, API and app host `evm-explorer-testnet.xitchain.com`, stats service under `/stats-service`, MetaMask as wallet, no ads, no gas tracker.
+Main settings: network name `Xitchain Testnet`, chain ID `101090`, currency XTC (18 decimals), testnet flag, API and app host `evm-explorer-testnet.xitchain.com`, stats service under `/stats-service`, MetaMask as wallet, no ads, no gas tracker.
 
 Logo and icon: `NEXT_PUBLIC_NETWORK_LOGO` and `NEXT_PUBLIC_NETWORK_ICON` are set, and the frontend reads them from `/assets/configs/network_logo.svg` and `/assets/configs/network_icon.svg`; with `_dark` versions for the dark theme. The logo is the tile and wordmark of xitcoin.com (`server/network_logo.svg`, `server/network_logo_dark.svg`), the icon is the tile alone (`server/network_icon.svg`), and `server/favicon/` holds the browser icons. No source patch is applied for branding. Image-level fixes (icon sprite, missing module link) are listed in [`BLOCKSCOUT_IMAGE_PROVENANCE.md`](BLOCKSCOUT_IMAGE_PROVENANCE.md).
 
